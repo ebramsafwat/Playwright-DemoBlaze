@@ -4,8 +4,18 @@
 ```bash
 npm install
 npx playwright install
+```
+
+## Run Tests
+
+```bash
 npx playwright test
-npx playwright install chromium
+```
+
+## View Report
+
+```bash
+npx playwright show-report
 ```
 
 ## Run
