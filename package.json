@@ -1,0 +1,27 @@
+{
+  "name": "demoblaze-e2e",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript E2E tests for https://www.demoblaze.com",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:codegen": "playwright codegen https://www.demoblaze.com",
+    "typecheck": "tsc --noEmit",
+    "test:smoke": "playwright test demoblaze.e2e.spec.ts",
+    "test:e2e": "playwright test tests/demoblaze.e2e.spec.ts",
+    "test:signup": "playwright test tests/01-signup.spec.ts",
+    "test:login": "playwright test tests/02-login.spec.ts",
+    "test:laptops": "playwright test tests/03-laptops.spec.ts",
+    "test:product": "playwright test tests/04-product.spec.ts",
+    "test:cart": "playwright test tests/05-cart.spec.ts",
+    "test:order": "playwright test tests/06-place-order.spec.ts",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
